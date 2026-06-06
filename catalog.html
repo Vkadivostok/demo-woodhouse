@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог проектов деревянных домов под ключ — WOODHOUSE</title>
+    <meta name="description" content="Широкий выбор типовых и индивидуальных проектов деревянных домов из бревна, бруса и каркасных конструкций с ценами, планами и фото.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .filter-bar {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            background-color: var(--white);
+            border: 1px solid var(--light-gray);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-family: var(--font-subheading);
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background-color: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🌲</span>WOOD<span>HOUSE</span>
+            </a>
+            
+            <button class="nav-toggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav>
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="catalog.html" class="nav-link active">Проекты</a>
+                <a href="technology.html" class="nav-link">Технологии</a>
+                <a href="calculator.html" class="nav-link">Калькулятор</a>
+            </nav>
+            
+            <div class="header-contact">
+                <a href="tel:+78005553535" class="phone-link">+7 (800) 555-35-35</a>
+                <a href="calculator.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Рассчитать проект</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Catalog Title -->
+    <section class="section" style="background-color: rgba(74, 51, 33, 0.02); padding: 80px 0 40px;">
+        <div class="container text-center" style="text-align: center;">
+            <span class="section-subtitle">Готовые проекты</span>
+            <h1 class="hero-title" style="font-size: 3rem; margin-bottom: 15px;">Каталог наших проектов</h1>
+            <p style="max-width: 600px; margin: 0 auto; color: #666;">Выберите идеальный проект деревянного дома для вашей семьи. Любой проект может быть изменен под ваши требования и особенности вашего участка.</p>
+        </div>
+    </section>
+
+    <!-- Catalog Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Filter Bar (Visual/Static styling) -->
+            <div class="filter-bar">
+                <button class="filter-btn active">Все проекты</button>
+                <button class="filter-btn">Скандинавский стиль</button>
+                <button class="filter-btn">Классика из бревна</button>
+                <button class="filter-btn">Барнхаусы</button>
+                <button class="filter-btn">Уютные A-Frame</button>
+            </div>
+
+            <!-- House Cards Grid -->
+            <div class="catalog-grid">
+                <!-- House 1: Scandi -->
+                <div class="house-card">
+                    <div class="house-img-container">
+                        <span class="house-tag">Скандинавский</span>
+                        <img src="assets/house_scandi.png" alt="Скандинавский деревянный дом Фьорд">
+                    </div>
+                    <div class="house-info">
+                        <h3 class="house-title">Проект «Фьорд»</h3>
+                        <p style="font-size: 0.85rem; color: #777; margin-bottom: 15px;">Современный коттедж в скандинавском стиле с панорамным остеклением и просторной открытой верандой.</p>
+                        <div class="house-specs">
+                            <span class="spec-item">📏 145 м²</span>
+                            <span class="spec-item">🪜 2 этажа</span>
+                            <span class="spec-item">🛏️ 3 спальни</span>
+                        </div>
+                        <div class="house-footer">
+                            <div>
+                                <div class="house-price-lbl">Стоимость под ключ</div>
+                                <div class="house-price">4 850 000 ₽</div>
+                            </div>
+                            <a href="#catalog-order" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem;">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- House 2: Log Cabin -->
+                <div class="house-card">
+                    <div class="house-img-container">
+                        <span class="house-tag">Классика</span>
+                        <img src="assets/house_log_cabin.png" alt="Классическая усадьба из бревна">
+                    </div>
+                    <div class="house-info">
+                        <h3 class="house-title">Проект «Усадьба»</h3>
+                        <p style="font-size: 0.85rem; color: #777; margin-bottom: 15px;">Традиционный загородный дом премиум-уровня из архангельской сосны ручной рубки с балконом и вторым светом.</p>
+                        <div class="house-specs">
+                            <span class="spec-item">📏 210 м²</span>
+                            <span class="spec-item">🪜 2 этажа</span>
+                            <span class="spec-item">🛏️ 4 спальни</span>
+                        </div>
+                        <div class="house-footer">
+                            <div>
+                                <div class="house-price-lbl">Стоимость под ключ</div>
+                                <div class="house-price">6 920 000 ₽</div>
+                            </div>
+                            <a href="#catalog-order" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem;">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- House 3: Barnhouse -->
+                <div class="house-card">
+                    <div class="house-img-container">
+                        <span class="house-tag">Барнхаус</span>
+                        <img src="assets/house_barnhouse.png" alt="Современный барнхаус">
+                    </div>
+                    <div class="house-info">
+                        <h3 class="house-title">Проект «Барн»</h3>
+                        <p style="font-size: 0.85rem; color: #777; margin-bottom: 15px;">Стильный и минималистичный дом с двухскатной крышей без свесов, сочетающий дерево, металл и панорамное стекло.</p>
+                        <div class="house-specs">
+                            <span class="spec-item">📏 115 м²</span>
+                            <span class="spec-item">🪜 1 этаж</span>
+                            <span class="spec-item">🛏️ 2 спальни</span>
+                        </div>
+                        <div class="house-footer">
+                            <div>
+                                <div class="house-price-lbl">Стоимость под ключ</div>
+                                <div class="house-price">3 980 000 ₽</div>
+                            </div>
+                            <a href="#catalog-order" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem;">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- House 4: A-Frame -->
+                <div class="house-card">
+                    <div class="house-img-container">
+                        <span class="house-tag">A-Frame</span>
+                        <img src="assets/house_a_frame.png" alt="Дачный деревянный A-Frame дом Тайга">
+                    </div>
+                    <div class="house-info">
+                        <h3 class="house-title">Проект «Тайга»</h3>
+                        <p style="font-size: 0.85rem; color: #777; margin-bottom: 15px;">Уютный треугольный дом-шалаш, идеальный для загородного отдыха, глэмпинга или гостевого дома в лесу.</p>
+                        <div class="house-specs">
+                            <span class="spec-item">📏 85 м²</span>
+                            <span class="spec-item">🪜 1.5 этажа</span>
+                            <span class="spec-item">🛏️ 2 спальни</span>
+                        </div>
+                        <div class="house-footer">
+                            <div>
+                                <div class="house-price-lbl">Стоимость под ключ</div>
+                                <div class="house-price">2 750 000 ₽</div>
+                            </div>
+                            <a href="#catalog-order" class="btn btn-primary" style="padding: 10px 18px; font-size: 0.8rem;">Заказать</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Request Form -->
+    <section class="section" id="catalog-order" style="background-color: #f3f3ee; border-top: 1px solid var(--light-gray);">
+        <div class="container contact-grid">
+            <div class="contact-info-panel">
+                <span class="section-subtitle">Индивидуальный расчет</span>
+                <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Не нашли подходящий проект?</h2>
+                <p style="color: #555; margin-bottom: 25px;">Пришлите нам любой чертеж, эскиз, фото понравившегося дома или планировку от руки. Архитекторы бесплатно сделают расчет стоимости строительства и составят техническое описание проекта.</p>
+                <div class="tech-list" style="margin-top: 20px;">
+                    <li style="margin-bottom: 10px;">Проектирование в 3D формате бесплатно</li>
+                    <li style="margin-bottom: 10px;">Адаптация под любой тип грунта и фундамента</li>
+                    <li style="margin-bottom: 10px;">Подбор материалов под ваш запланированный бюджет</li>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <h3>Заказать расчет проекта по своим размерам</h3>
+                <p>Заполните форму, и мы оперативно свяжемся для обсуждения планировки и деталей вашего идеального дома.</p>
+                <form id="catalog-lead-form">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" rows="3" placeholder="Опишите ваши пожелания (площадь, количество этажей, спален или материал)" style="resize: none;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">Отправить на расчет</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-column footer-about">
+                <a href="index.html" class="logo" style="color: var(--white); margin-bottom: 20px;">
+                    <span class="logo-icon">🌲</span>WOOD<span>HOUSE</span>
+                </a>
+                <p>Строительство деревянных домов премиального уровня с 2012 года. Своё лесозаготовительное производство полного цикла.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Навигация</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Наши проекты</a></li>
+                    <li><a href="technology.html">О технологиях</a></li>
+                    <li><a href="calculator.html">Калькулятор стоимости</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Каталог проектов</h4>
+                <ul class="footer-links">
+                    <li><a href="catalog.html">Скандинавские дома</a></li>
+                    <li><a href="catalog.html">Классические бревенчатые усадьбы</a></li>
+                    <li><a href="catalog.html">Современные барнхаусы</a></li>
+                    <li><a href="catalog.html">Уютные A-Frame дачи</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-newsletter">
+                <h4>Подпишитесь на новости</h4>
+                <p style="color: #888; margin-bottom: 15px;">Полезные советы по уходу за деревянным домом и новости о скидках.</p>
+                <form id="newsletter-form-catalog">
+                    <input type="email" class="form-control" placeholder="Ваш Email" required style="background-color: #2b2b2b; border-color: #3f3f3f; color: var(--white);">
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 10px;">Подписаться</button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 WOODHOUSE. Все права защищены. Разработано в рамках демонстрационного проекта.</p>
+            <p>Тел: <a href="tel:+78005553535" style="color: var(--white);">+7 (800) 555-35-35</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
